@@ -1,0 +1,28 @@
+COPYRIGHT (c) 2025 Kyaw Wai Yan Naing (Kaelion)
+
+THIS SOFTWARE IS PROVIDED FOR FREE USE, MODIFICATION, AND DISTRIBUTION UNDER THE FOLLOWING STRICT TERMS. VIOLATION OF THESE TERMS MAY RESULT IN LEGAL ACTION AND LIABILITY FOR DAMAGES.
+
+✅ PERMITTED:
+- Free use for any purpose (personal, educational, non-profit, commercial)
+- Modification and improvement of the source code
+- Redistribution of unmodified or modified versions, provided that:
+    * The original copyright notice and this license are included
+    * The redistributed software remains free of charge
+    * Any modifications are clearly documented
+
+❌ STRICTLY PROHIBITED (HIGHEST PRIORITY):
+- SELLING, RESELLING, OR LICENSING THIS SOFTWARE FOR A FEE
+- INCLUDING THIS SOFTWARE IN ANY PAID PRODUCT, SERVICE, OR SUBSCRIPTION
+- CHARGING FOR ACCESS, INSTALLATION, OR SUPPORT AS A CONDITION OF USE
+- USING THIS SOFTWARE AS PART OF A COMMERCIAL SERVICE THAT REQUIRES PAYMENT FOR THE SOFTWARE'S FUNCTIONALITY
+
+⚠️ LEGAL WARNING:
+Any person or entity found to be selling or commercially exploiting this software without explicit written permission from the copyright holder will be subject to:
+- Immediate cease and desist
+- Legal action for copyright infringement
+- Claims for monetary damages (including lost revenue and legal fees)
+- Maximum penalties allowable under applicable law (including statutory damages)
+
+This software is provided "AS IS", without warranty of any kind, express or implied. The copyright holder assumes no liability for any damages arising from its use.
+
+For special licensing (e.g., for paid integration into a commercial product), contact the copyright holder.
